@@ -1,0 +1,5 @@
+requirements.txt
+ccxt==4.2.82
+pandas
+pandas_ta
+requests
